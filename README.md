@@ -1,3 +1,5 @@
+> **This project has moved.** [Open the live demo](https://abdurrah0006.github.io/mini-projects/todo-list/) or [browse the maintained source](https://github.com/abdurrah0006/mini-projects/tree/main/todo-list). This archive preserves the original history.
+
 # Minimalist To-Do List
 
 A lightweight task list for the browser, built with **HTML, CSS, and vanilla JavaScript**. Tasks can be added, marked complete, removed, and filtered. The app stores the list in browser `localStorage` so it remains available after a refresh on the same browser.
